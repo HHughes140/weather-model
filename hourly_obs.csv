@@ -1,0 +1,6 @@
+timestamp,date,hour,location,temperature_f,dewpoint,max_temp_6h,min_temp_6h,humidity,wind_speed,wind_direction,wind_gust,visibility,condition,sky_condition,pressure_in,pressure_mb
+2025-03-15 12:51:00,2025-03-15,12,"Central Park, New York",48.0,39.0,,,71,0,Calm,,10.0,Overcast,OVC013,30.16,1020.5
+2025-03-15 11:51:00,2025-03-15,11,"Central Park, New York",44.1,39.0,,,83,0,Calm,,10.0,Overcast,OVC006,30.16,1020.5
+2025-03-15 10:51:00,2025-03-15,10,"Central Park, New York",43.0,37.9,,,82,7,SE,,10.0,Overcast,OVC008,30.17,1020.8
+2025-03-15 09:51:00,2025-03-15,9,"Central Park, New York",43.0,37.9,,,82,0,Calm,,10.0,Overcast,OVC007,30.17,1020.8
+2025-03-15 08:51:00,2025-03-15,8,"Central Park, New York",42.1,37.9,,,85,6,Vrbl,,10.0,Overcast,OVC006,30.18,1021.2

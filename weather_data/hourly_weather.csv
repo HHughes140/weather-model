@@ -1,0 +1,334 @@
+timestamp,date,hour,location,temperature_f,condition,humidity,wind_speed,wind_direction,pressure_in,pressure_mb,dewpoint,visibility
+2025-03-15 10:52:34,2025-03-15,10,"Central Park, New York",43,Overcast,82,,,30.17,1020.8,38,10.0
+2025-03-15,100,91,12.66,1021,42.31,35.53,10.0,Drizzle,light intensity drizzle,170,openweathermap
+2025-03-15 11:52:34,2025-03-15,11,"Central Park, New York",43,Overcast,82,7,SE,30.17,1020.8,38,10.0
+2025-03-15,100,90,12.66,1020,43.29,36.75,10.0,Drizzle,light intensity drizzle,170,openweathermap
+2025-03-15 13:52:16,2025-03-15,13,"Central Park, New York",48,Overcast,71,0,Calm,30.16,1020.5,39,10.0
+2025-03-15,100,86,6.91,1019,46.15,42.58,10.0,Haze,haze,200,openweathermap
+2025-03-15 14:52:17,2025-03-15,14,"Central Park, New York",48,Overcast,74,5,SE,30.15,1020.1,40,10.0
+2025-03-15,100,85,9.22,1019,46.42,41.9,10.0,Clouds,overcast clouds,160,openweathermap
+2025-03-15 15:52:17,2025-03-15,15,"Central Park, New York",47,Overcast,77,7,SE,30.13,1019.6,40,10.0
+2025-03-15,100,85,8.05,1018,46.51,42.49,10.0,Haze,haze,160,openweathermap
+2025-03-15 16:52:12,2025-03-15,16,"Central Park, New York",47,Overcast,77,5,Vrbl,30.13,1019.5,40,10.0
+2025-03-15,100,84,9.22,1017,47.14,42.78,10.0,Clouds,overcast clouds,170,openweathermap
+2025-03-15 17:52:12,2025-03-15,17,"Central Park, New York",48,Overcast,74,,,30.1,1018.6,40,10.0
+2025-03-15,100,84,9.22,1017,47.35,43.05,10.0,Clouds,overcast clouds,130,openweathermap
+2025-03-15 18:52:13,2025-03-15,18,"Central Park, New York",48,Overcast,77,3,S,30.1,1018.6,41,10.0
+2025-03-15,100,88,8.05,1018,46.4,42.35,8.047,Mist,mist,130,openweathermap
+2025-03-15 19:52:12,2025-03-15,19,"Central Park, New York",47,Overcast,86,5,S,30.1,1018.4,43,7.0
+2025-03-15,100,92,8.05,1018,45.75,41.58,10.0,Drizzle,light intensity drizzle,130,openweathermap
+2025-03-15 20:52:13,2025-03-15,20,"Central Park, New York",47,Fog/Mist,86,6,SE,30.09,1018.2,43,6.0
+2025-03-15,100,93,10.36,1018,45.9,40.82,9.656,Mist,mist,120,openweathermap
+2025-03-16 06:52:22,2025-03-16,6,"Central Park, New York",49,Fog/Mist,93,5,SE,30.03,1016.2,47,1.25
+2025-03-16,100,96,5.99,1015,47.95,45.23,3.219,Mist,mist,73,openweathermap
+2025-03-16 06:52:38,2025-03-16,6,"Central Park, New York",49,Fog/Mist,93,5,SE,30.03,1016.2,47,1.25
+2025-03-16,100,96,5.99,1015,47.95,45.23,3.219,Mist,mist,73,openweathermap
+2025-03-16 07:52:40,2025-03-16,7,"Central Park, New York",49,Fog/Mist,93,3,Vrbl,30.03,1015.9,47,2.0
+2025-03-16,100,96,7,1016,48.9,45.86,2.414,Mist,mist,112,openweathermap
+2025-03-16 07:52:41,2025-03-16,7,"Central Park, New York",49,Fog/Mist,93,3,Vrbl,30.03,1015.9,47,2.0
+2025-03-16,100,96,7,1016,48.9,45.86,2.414,Mist,mist,112,openweathermap
+2025-03-16 08:52:41,2025-03-16,8,"Central Park, New York",50,Fog,93,6,SE,30.04,1016.4,48,0.5
+2025-03-16,100,96,8.05,1016,50.86,50.16,2.414,Mist,mist,200,openweathermap
+2025-03-16 08:52:42,2025-03-16,8,"Central Park, New York",50,Fog,93,6,SE,30.04,1016.4,48,0.5
+2025-03-16,100,96,8.05,1016,50.86,50.16,2.414,Mist,mist,200,openweathermap
+2025-03-16 09:52:41,2025-03-16,9,"Central Park, New York",54,Fog/Mist,93,7,SE,30.03,1016.2,52,2.0
+2025-03-16,100,96,9.22,1016,52.99,52.5,4.828,Mist,mist,180,openweathermap
+2025-03-16 09:52:42,2025-03-16,9,"Central Park, New York",54,Fog/Mist,93,7,SE,30.03,1016.2,52,2.0
+2025-03-16,100,96,9.22,1016,52.99,52.5,4.828,Mist,mist,180,openweathermap
+2025-03-16 10:52:41,2025-03-16,10,"Central Park, New York",55,Fog/Mist,90,6,Vrbl,30.03,1015.9,52,6.0
+2025-03-16,100,94,12.66,1016,55.81,55.51,10.0,Mist,mist,180,openweathermap
+2025-03-16 10:52:42,2025-03-16,10,"Central Park, New York",55,Fog/Mist,90,6,Vrbl,30.03,1015.9,52,6.0
+2025-03-16,100,94,12.66,1016,55.81,55.51,10.0,Mist,mist,180,openweathermap
+2025-03-16 11:52:42,2025-03-16,11,"Central Park, New York",57,Mostly Cloudy,87,8,SE,30.01,1015.5,53,10.0
+2025-03-16,20,90,16.11,1015,56.91,56.53,10.0,Drizzle,drizzle,160,openweathermap
+2025-03-16 11:52:42,2025-03-16,11,"Central Park, New York",57,Mostly Cloudy,87,8,SE,30.01,1015.5,53,10.0
+2025-03-16,20,90,16.11,1015,56.91,56.53,10.0,Drizzle,drizzle,160,openweathermap
+2025-03-16 12:52:42,2025-03-16,12,"Central Park, New York",58,Partly Cloudy,78,7,Vrbl,30.0,1015.0,51,9.0
+2025-03-16,40,86,18.41,1014,57.96,57.49,10.0,Drizzle,drizzle,170,openweathermap
+2025-03-16 12:52:42,2025-03-16,12,"Central Park, New York",58,Partly Cloudy,78,7,Vrbl,30.0,1015.0,51,9.0
+2025-03-16,40,86,18.41,1014,57.96,57.49,10.0,Drizzle,drizzle,170,openweathermap
+2025-03-16 13:52:42,2025-03-16,13,"Central Park, New York",58,Fair,78,9,S,29.99,1014.6,51,9.0
+2025-03-16,0,86,21.85,1013,58.17,57.74,10.0,Haze,haze,180,openweathermap
+2025-03-16 13:52:42,2025-03-16,13,"Central Park, New York",58,Fair,78,9,S,29.99,1014.6,51,9.0
+2025-03-16,0,86,21.85,1013,58.17,57.74,10.0,Haze,haze,180,openweathermap
+2025-03-16 14:52:42,2025-03-16,14,"Central Park, New York",60,A Few Clouds,75,20,G,29.95,1013.5,52,9.0
+2025-03-16 14:52:42,2025-03-16,14,"Central Park, New York",60,A Few Clouds,75,20,G,29.95,1013.5,52,9.0
+2025-03-16,20,84,21.85,1013,59.38,58.96,10.0,Haze,haze,160,openweathermap
+2025-03-16,20,84,21.85,1013,59.38,58.96,10.0,Haze,haze,160,openweathermap
+2025-03-16 15:52:42,2025-03-16,15,"Central Park, New York",61,A Few Clouds,75,20,G,29.92,1012.5,53,9.0
+2025-03-16 15:52:42,2025-03-16,15,"Central Park, New York",61,A Few Clouds,75,20,G,29.92,1012.5,53,9.0
+2025-03-16,20,83,19.57,1012,58.87,58.37,10.0,Haze,haze,180,openweathermap
+2025-03-16,20,83,19.57,1012,58.87,58.37,10.0,Haze,haze,180,openweathermap
+2025-03-16 16:52:42,2025-03-16,16,"Central Park, New York",58,Fair,78,18,G,29.9,1011.7,51,8.0
+2025-03-16 16:52:42,2025-03-16,16,"Central Park, New York",58,Fair,78,18,G,29.9,1011.7,51,8.0
+2025-03-16,0,85,18.41,1011,56.91,56.3,10.0,Haze,haze,170,openweathermap
+2025-03-16,0,85,18.41,1011,56.91,56.3,10.0,Haze,haze,170,openweathermap
+2025-03-16 17:52:42,2025-03-16,17,"Central Park, New York",57,Fair,81,20,G,29.88,1011.0,51,9.0
+2025-03-16 17:52:42,2025-03-16,17,"Central Park, New York",57,Fair,81,20,G,29.88,1011.0,51,9.0
+2025-03-16,0,86,24.16,1012,56.21,55.58,10.0,Haze,haze,170,openweathermap
+2025-03-16,0,86,24.16,1012,56.21,55.58,10.0,Haze,haze,170,openweathermap
+2025-03-16 18:52:43,2025-03-16,18,"Central Park, New York",57,Mostly Cloudy,81,8,SE,29.88,1011.2,51,8.0
+2025-03-16 18:52:43,2025-03-16,18,"Central Park, New York",57,Mostly Cloudy,81,8,SE,29.88,1011.2,51,8.0
+2025-03-16,75,86,21.85,1012,56.08,55.44,10.0,Haze,haze,200,openweathermap
+2025-03-16,75,86,21.85,1012,56.08,55.44,10.0,Haze,haze,200,openweathermap
+2025-03-16 19:52:43,2025-03-16,19,"Central Park, New York",56,Mostly Cloudy,84,23,G,29.87,1010.7,51,8.0
+2025-03-16 19:52:43,2025-03-16,19,"Central Park, New York",56,Mostly Cloudy,84,23,G,29.87,1010.7,51,8.0
+2025-03-16,75,89,18.41,1012,55.18,54.59,10.0,Haze,haze,180,openweathermap
+2025-03-16 20:52:44,2025-03-16,20,"Central Park, New York",56,Mostly Cloudy,84,22,G,29.87,1010.6,51,8.0
+2025-03-16 20:52:44,2025-03-16,20,"Central Park, New York",56,Mostly Cloudy,84,22,G,29.87,1010.6,51,8.0
+2025-03-16,75,89,20.71,1011,56.01,55.49,10.0,Haze,haze,170,openweathermap
+2025-03-16,75,89,20.71,1011,56.01,55.49,10.0,Haze,haze,170,openweathermap
+2025-03-17 06:52:53,2025-03-17,6,"Central Park, New York",55,Rain Fog/Mist,93,0,Calm,29.82,1008.9,53,2.5
+2025-03-17,100,95,3.44,1009,54.54,54.16,1.207,Mist,mist,30,openweathermap
+2025-03-17 07:52:10,2025-03-17,7,"Central Park, New York",55,Light Rain Fog/Mist,93,5,NE,29.78,1007.4,53,2.5
+2025-03-17,100,95,5.75,1009,54.64,54.27,8.047,Mist,mist,50,openweathermap
+2025-03-17 08:52:09,2025-03-17,8,"Central Park, New York",54,Light Rain Fog/Mist,93,3,W,29.8,1008.3,52,1.75
+2025-03-17,75,95,8.05,1010,55.09,54.77,6.437,Mist,mist,270,openweathermap
+2025-03-17 09:52:10,2025-03-17,9,"Central Park, New York",56,Fog/Mist,93,0,Calm,29.81,1008.6,54,3.0
+2025-03-17,100,94,9.22,1010,55.6,55.27,4.828,Mist,mist,240,openweathermap
+2025-03-17 10:52:10,2025-03-17,10,"Central Park, New York",56,Fog/Mist,93,3,SW,29.83,1009.2,54,2.5
+2025-03-17,100,94,6.91,1011,56.16,55.89,9.656,Mist,mist,240,openweathermap
+2025-03-17 11:52:10,2025-03-17,11,"Central Park, New York",57,Fog/Mist,87,3,Vrbl,29.84,1009.6,53,6.0
+2025-03-17,100,94,5.75,1010,56.19,55.92,6.437,Mist,mist,230,openweathermap
+2025-03-17 12:52:11,2025-03-17,12,"Central Park, New York",58,Fog/Mist,87,0,Calm,29.84,1009.7,54,5.0
+2025-03-17,100,88,17.27,1010,54.81,54.12,10.0,Clouds,overcast clouds,320,openweathermap
+2025-03-17 13:52:12,2025-03-17,13,"Central Park, New York",54,Overcast,80,,,29.84,1009.4,48,10.0
+2025-03-17,100,82,14.97,1008,54.48,53.49,10.0,Clouds,overcast clouds,320,openweathermap
+2025-03-17 14:52:13,2025-03-17,14,"Central Park, New York",54,Overcast,77,6,Vrbl,29.84,1009.4,47,10.0
+2025-03-17,100,76,18.41,1009,52.23,50.72,10.0,Clouds,overcast clouds,330,openweathermap
+2025-03-17 15:52:13,2025-03-17,15,"Central Park, New York",51,Overcast,69,,,29.84,1009.7,41,10.0
+2025-03-17,100,71,20.71,1010,51.37,49.55,10.0,Clouds,overcast clouds,350,openweathermap
+2025-03-17 16:52:13,2025-03-17,16,"Central Park, New York",51,Overcast,66,3,Vrbl,29.86,1010.5,40,10.0
+2025-03-17,100,67,16.11,1011,50.77,48.7,10.0,Clouds,overcast clouds,320,openweathermap
+2025-03-17 17:52:13,2025-03-17,17,"Central Park, New York",50,Overcast,57,24,G,29.86,1010.5,35,10.0
+2025-03-17,100,63,21.85,1011,50.31,48,10.0,Clouds,overcast clouds,320,openweathermap
+2025-03-17 18:52:13,2025-03-17,18,"Central Park, New York",50,Overcast,54,5,Vrbl,29.9,1011.5,34,10.0
+2025-03-17,100,64,19.57,1012,48.88,42.22,10.0,Clouds,overcast clouds,340,openweathermap
+2025-03-17 19:52:14,2025-03-17,19,"Central Park, New York",49,Mostly Cloudy,52,18,G,29.92,1012.4,32,10.0
+2025-03-17,100,64,21.85,1012,46.54,38.7,10.0,Clouds,overcast clouds,330,openweathermap
+2025-03-17 20:52:14,2025-03-17,20,"Central Park, New York",46,Overcast,56,,,29.92,1012.5,31,10.0
+2025-03-17,100,65,20,1014,43.54,35.11,10.0,Clouds,overcast clouds,355,openweathermap
+2025-03-18 06:52:22,2025-03-18,6,"Central Park, New York",36,Fair,59,20,G,30.06,1017.2,23,10.0
+2025-03-18,0,67,18.01,1018,35.51,25.14,10.0,Clear,clear sky,21,openweathermap
+2025-03-18 07:52:39,2025-03-18,7,"Central Park, New York",35,Fair,59,18,G,30.07,1017.5,22,10.0
+2025-03-18,0,65,17.27,1019,35.26,25.03,10.0,Clear,clear sky,350,openweathermap
+2025-03-18 08:52:39,2025-03-18,8,"Central Park, New York",35,Fair,57,16,G,30.09,1018.0,21,10.0
+2025-03-18,0,59,18.01,1019,37.62,27.88,10.0,Clear,clear sky,15,openweathermap
+2025-03-18 09:52:40,2025-03-18,9,"Central Park, New York",36,,60,,,,,23
+2025-03-18,0,52,19.57,1019,40.37,31.06,10.0,Clear,clear sky,360,openweathermap
+2025-03-18 10:52:40,2025-03-18,10,"Central Park, New York",41,,45,,,,,21
+2025-03-18,0,44,18.01,1019,44.67,37.06,10.0,Clear,clear sky,60,openweathermap
+2025-03-18 11:52:39,2025-03-18,11,"Central Park, New York",45,,39,,,,,21
+2025-03-18,0,36,11.99,1018,48.34,43.34,10.0,Clear,clear sky,42,openweathermap
+2025-03-18 12:52:40,2025-03-18,12,"Central Park, New York",48,Fair,28,7,Vrbl,30.1,1018.6,16,10.0
+2025-03-18,0,32,12.66,1018,51.28,47.61,10.0,Clear,clear sky,10,openweathermap
+2025-03-18 13:52:40,2025-03-18,13,"Central Park, New York",52,Fair,23,9,NE,30.09,1018.3,15,10.0
+2025-03-18,0,29,13.8,1016,53.94,50.4,10.0,Clear,clear sky,10,openweathermap
+2025-03-18 14:52:41,2025-03-18,14,"Central Park, New York",54,Fair,20,7,NE,30.05,1016.8,14,10.0
+2025-03-18,0,26,9.22,1016,56.26,52.81,10.0,Clear,clear sky,10,openweathermap
+2025-03-18 15:52:41,2025-03-18,15,"Central Park, New York",56,Fair,19,3,Vrbl,30.03,1016.1,14,10.0
+2025-03-18,0,24,8.99,1016,58.6,55.29,10.0,Smoke,smoke,326,openweathermap
+2025-03-18 16:52:41,2025-03-18,16,"Central Park, New York",58,Fair,18,0,Calm,30.02,1015.6,14,10.0
+2025-03-18,0,23,7,1016,60.57,57.4,10.0,Clear,clear sky,329,openweathermap
+2025-03-18 17:52:42,2025-03-18,17,"Central Park, New York",60,Fair,16,3,Vrbl,30.01,1015.6,13,10.0
+2025-03-18,0,21,7,1016,60.98,57.76,10.0,Clear,clear sky,351,openweathermap
+2025-03-18 18:52:42,2025-03-18,18,"Central Park, New York",61,Fair,17,0,Calm,30.03,1016.0,15,10.0
+2025-03-18,0,25,6.91,1017,59.58,56.41,10.0,Clear,clear sky,320,openweathermap
+2025-03-18 19:52:43,2025-03-18,19,"Central Park, New York",59,Fair,18,3,N,30.05,1016.9,15,10.0
+2025-03-18,0,30,6.91,1018,56.44,53.2,10.0,Clear,clear sky,70,openweathermap
+2025-03-18 20:52:42,2025-03-18,20,"Central Park, New York",55,Fair,24,5,Vrbl,30.06,1017.2,19,10.0
+2025-03-18,0,38,4.61,1018,52.66,49.42,10.0,Clear,clear sky,0,openweathermap
+2025-03-19 06:52:51,2025-03-19,6,"Central Park, New York",45,Fair,54,,,30.1,1018.4,29,10.0
+2025-03-19,0,69,5.75,1019,43.14,39.65,10.0,Clear,clear sky,30,openweathermap
+2025-03-19 07:52:07,2025-03-19,7,"Central Park, New York",44,Fair,55,0,Calm,30.11,1019.0,29,10.0
+2025-03-19,0,67,5.75,1019,43.86,40.51,10.0,Clear,clear sky,40,openweathermap
+2025-03-19 08:52:08,2025-03-19,8,"Central Park, New York",45,Fair,52,5,SE,30.13,1019.4,28,10.0
+2025-03-19,0,59,5.75,1020,46.35,43.47,10.0,Clear,clear sky,30,openweathermap
+2025-03-19 09:52:08,2025-03-19,9,"Central Park, New York",47,Fair,50,6,SE,30.13,1019.6,29,10.0
+2025-03-19,0,51,5.99,1020,48.78,46.22,10.0,Clear,clear sky,147,openweathermap
+2025-03-19 10:52:08,2025-03-19,10,"Central Park, New York",51,Fair,43,3,NE,30.15,1020.2,29,10.0
+2025-03-19,0,44,4,1020,52.02,48.99,10.0,Clear,clear sky,360,openweathermap
+2025-03-19 11:52:08,2025-03-19,11,"Central Park, New York",54,Fair,37,5,Vrbl,30.14,1019.9,28,10.0
+2025-03-19,0,39,6.91,1020,55.42,52.48,10.0,Clear,clear sky,50,openweathermap
+2025-03-19 12:52:09,2025-03-19,12,"Central Park, New York",57,Fair,33,3,E,30.12,1019.2,28,10.0
+2025-03-19,0,34,5.01,1019,57.29,54.32,10.0,Clear,clear sky,200,openweathermap
+2025-03-19 13:52:09,2025-03-19,13,"Central Park, New York",59,Fair,26,5,Vrbl,30.11,1018.6,24,10.0
+2025-03-19,0,31,9.22,1018,58.84,55.89,10.0,Clear,clear sky,150,openweathermap
+2025-03-19 14:52:09,2025-03-19,14,"Central Park, New York",61,Fair,21,7,Vrbl,30.08,1017.7,21,10.0
+2025-03-19,0,29,11.5,1017,59.76,56.79,10.0,Clear,clear sky,200,openweathermap
+2025-03-19 15:52:08,2025-03-19,15,"Central Park, New York",62,Fair,14,7,Vrbl,30.05,1016.8,12,10.0
+2025-03-19,0,23,9.22,1017,60.6,57.45,10.0,Clear,clear sky,170,openweathermap
+2025-03-19 16:52:08,2025-03-19,16,"Central Park, New York",61,Fair,13,7,S,30.05,1016.7,10,10.0
+2025-03-19,0,25,9.22,1017,59.4,56.21,10.0,Clear,clear sky,180,openweathermap
+2025-03-19 17:52:09,2025-03-19,17,"Central Park, New York",60,Fair,14,6,SE,30.03,1016.0,10,10.0
+2025-03-19,0,34,12.66,1017,56.3,53.22,10.0,Clear,clear sky,150,openweathermap
+2025-03-19 18:52:09,2025-03-19,18,"Central Park, New York",56,Fair,15,21,G,30.02,1015.6,9,10.0
+2025-03-19,0,50,14.97,1017,52.5,49.8,10.0,Clear,clear sky,150,openweathermap
+2025-03-19 19:52:09,2025-03-19,19,"Central Park, New York",53,Fair,41,9,S,30.02,1015.9,30,10.0
+2025-03-19,0,62,10.36,1017,49.98,45.9,10.0,Clear,clear sky,140,openweathermap
+2025-03-19 20:52:10,2025-03-19,20,"Central Park, New York",52,Fair,50,3,Vrbl,30.01,1015.4,34,10.0
+2025-03-19,0,67,10.36,1017,48.78,44.4,10.0,Clear,clear sky,150,openweathermap
+2025-03-20 06:52:18,2025-03-20,6,"Central Park, New York",43,Fog/Mist,89,7,SE,29.93,1012.6,40,6.0
+2025-03-20,100,94,8.05,1013,42.57,37.69,4.828,Mist,mist,50,openweathermap
+2025-03-20 07:52:34,2025-03-20,7,"Central Park, New York",43,Fog/Mist,89,0,Calm,29.93,1012.7,40,4.0
+2025-03-20,100,94,9.22,1013,42.87,37.53,4.828,Mist,mist,70,openweathermap
+2025-03-20 08:52:34,2025-03-20,8,"Central Park, New York",43,Fog/Mist,93,5,Vrbl,29.92,1012.4,41,2.5
+2025-03-20,100,94,9.22,1012,43.61,38.44,4.828,Mist,mist,120,openweathermap
+2025-03-20 09:52:34,2025-03-20,9,"Central Park, New York",44,Fog/Mist,93,6,SE,29.9,1011.7,42,3.0
+2025-03-20,100,81,9.22,1012,53.76,52.65,4.023,Mist,mist,130,openweathermap
+2025-03-20 10:52:35,2025-03-20,10,"Central Park, New York",46,Fog/Mist,89,7,SE,29.89,1011.2,43,4.0
+2025-03-20,100,78,10.36,1011,56.91,55.98,6.437,Mist,mist,130,openweathermap
+2025-03-20 11:52:35,2025-03-20,11,"Central Park, New York",46,Fog/Mist,89,,,29.85,1010.1,43,5.0
+2025-03-20,100,75,12.66,1009,58.78,57.88,8.047,Mist,mist,150,openweathermap
+2025-03-20 12:52:35,2025-03-20,12,"Central Park, New York",47,Overcast,83,6,Vrbl,29.83,1009.3,42,10.0
+2025-03-20,100,72,11.5,1008,60.55,59.68,10.0,Mist,mist,150,openweathermap
+2025-03-20 13:52:37,2025-03-20,13,"Central Park, New York",48,Overcast,80,8,S,29.81,1008.6,42,10.0
+2025-03-20,100,68,12.66,1006,62.91,62.1,4.023,Haze,haze,140,openweathermap
+2025-03-20 14:52:37,2025-03-20,14,"Central Park, New York",48,Overcast,80,10,SE,29.78,1007.5,42,10.0
+2025-03-20,100,69,13.8,1005,62.26,61.43,10.0,Haze,haze,150,openweathermap
+2025-03-20 15:52:38,2025-03-20,15,"Central Park, New York",50,Mostly Cloudy,77,18,G,29.72,1005.6,43,10.0
+2025-03-20,40,71,12.66,1003,62.37,61.65,10.0,Clouds,scattered clouds,100,openweathermap
+2025-03-20 16:52:38,2025-03-20,16,"Central Park, New York",50,A Few Clouds,77,20,G,29.68,1004.2,43,10.0
+2025-03-20,40,72,12.66,1002,61.48,60.71,10.0,Clouds,scattered clouds,140,openweathermap
+2025-03-20 17:52:40,2025-03-20,17,"Central Park, New York",50,Mostly Cloudy,80,21,G,29.65,1003.1,44,10.0
+2025-03-20,75,74,12.66,1001,60.62,59.86,10.0,Drizzle,light intensity drizzle,140,openweathermap
+2025-03-20 18:52:39,2025-03-20,18,"Central Park, New York",50,Overcast,83,9,SE,29.61,1001.8,45,8.0
+2025-03-20,100,77,16.11,999,59.31,58.55,10.0,Drizzle,light intensity drizzle,130,openweathermap
+2025-03-20 19:52:40,2025-03-20,19,"Central Park, New York",49,Overcast,83,,,29.59,1001.1,44,10.0
+2025-03-20,100,75,9.22,998,58.71,57.81,10.0,Drizzle,light intensity drizzle,140,openweathermap
+2025-03-20 20:52:41,2025-03-20,20,"Central Park, New York",49,Overcast,83,22,G,29.55,1000.0,44,10.0
+2025-03-20,100,80,14.97,999,56.82,55.96,10.0,Drizzle,light intensity drizzle,110,2.94,openweathermap
+2025-03-21 06:52:49,2025-03-21,6,"Central Park, New York",42,Overcast,60,32,G,29.57,1000.5,29,10.0
+2025-03-21,100,60,19.57,1001,37.53,27.34,10.0,Clouds,overcast clouds,310,openweathermap
+2025-03-21 07:52:07,2025-03-21,7,"Central Park, New York",39,Overcast,62,23,G,29.61,1001.9,27,10.0
+2025-03-21,100,59,29.93,1003,37.35,24.87,10.0,Clouds,overcast clouds,310,openweathermap
+2025-03-21 08:52:07,2025-03-21,8,"Central Park, New York",38,Mostly Cloudy,62,26,G,29.64,1002.9,26,10.0
+2025-03-21,75,53,24.16,1005,37.89,26.74,10.0,Clouds,broken clouds,300,openweathermap
+2025-03-21 09:52:07,2025-03-21,9,"Central Park, New York",38,Fair,52,36,G,29.67,1003.8,22,10.0
+2025-03-21,40,49,25.01,1006,39.47,28.67,10.0,Clouds,scattered clouds,327,openweathermap
+2025-03-21 10:52:08,2025-03-21,10,"Central Park, New York",39,A Few Clouds,45,41,G,29.7,1005.0,19,10.0
+2025-03-21,75,42,15.01,1006,42.42,34.93,10.0,Clouds,broken clouds,313,openweathermap
+2025-03-21 11:52:08,2025-03-21,11,"Central Park, New York",41,Fair,38,,,29.7,1005.1,17,10.0
+2025-03-21,0,35,29.93,1006,44.83,35.04,10.0,Clear,clear sky,310,openweathermap
+2025-03-21 12:52:07,2025-03-21,12,"Central Park, New York",43,Fair,34,37,G,29.7,1005.1,16,10.0
+2025-03-21,0,28,24,1006,47.21,39.2,10.0,Clear,clear sky,330,openweathermap
+2025-03-21 13:52:08,2025-03-21,13,"Central Park, New York",46,Fair,27,,,29.71,1005.3,14,10.0
+2025-03-21,0,25,21,1006,49.62,42.93,10.0,Clear,clear sky,316,openweathermap
+2025-03-21 14:52:08,2025-03-21,14,"Central Park, New York",47,Fair,25,26,G,29.72,1005.7,13,10.0
+2025-03-21,0,24,10,1007,51.04,46.98,10.0,Clear,clear sky,315,openweathermap
+2025-03-21 15:52:08,2025-03-21,15,"Central Park, New York",49,Fair,21,24,G,29.72,1005.6,11,10.0
+2025-03-21,0,24,25.32,1007,52.57,48.67,10.0,Clear,clear sky,290,openweathermap
+2025-03-21 16:52:09,2025-03-21,16,"Central Park, New York",50,Fair,18,,,29.72,1005.7,8,10.0
+2025-03-21,0,24,23.02,1007,53.33,49.5,10.0,Clear,clear sky,320,openweathermap
+2025-03-21 17:52:10,2025-03-21,17,"Central Park, New York",50,Fair,17,33,G,29.75,1006.5,6,10.0
+2025-03-21,0,25,29.93,1009,53.29,49.5,10.0,Clear,clear sky,310,openweathermap
+2025-03-21 18:52:10,2025-03-21,18,"Central Park, New York",50,Fair,17,36,G,29.77,1007.3,7,10.0
+2025-03-21,0,29,21.85,1010,52.05,48.33,10.0,Clear,clear sky,310,openweathermap
+2025-03-21 19:52:11,2025-03-21,19,"Central Park, New York",49,Fair,20,26,G,29.81,1008.5,9,10.0
+2025-03-21,0,33,23.02,1011,47.39,39.61,10.0,Clear,clear sky,310,openweathermap
+2025-03-21 20:52:11,2025-03-21,20,"Central Park, New York",48,Fair,21,21,G,29.83,1009.5,10,10.0
+2025-03-21,0,33,16.11,1012,44.94,37.87,10.0,Clear,clear sky,310,openweathermap
+2025-03-22 06:52:18,2025-03-22,6,"Central Park, New York",46,Fair,33,,,29.83,1009.4,18,10.0
+2025-03-22,0,50,7,1009,43.83,39.74,10.0,Rain,light rain,176,0.25,openweathermap
+2025-03-22 07:52:37,2025-03-22,7,"Central Park, New York",46,Fair,34,6,Vrbl,29.83,1009.3,19,10.0
+2025-03-22,0,50,6.91,1009,44.58,40.71,10.0,Clear,clear sky,210,openweathermap
+2025-03-22 08:52:37,2025-03-22,8,"Central Park, New York",47,Fair,34,3,Vrbl,29.81,1008.8,20,10.0
+2025-03-22,0,49,8.05,1009,46.45,42.42,10.0,Clear,clear sky,210,openweathermap
+2025-03-22 09:52:37,2025-03-22,9,"Central Park, New York",48,Fair,36,6,Vrbl,29.81,1008.7,22,10.0
+2025-03-22,0,46,6.91,1008,49.15,46.2,10.0,Clear,clear sky,280,openweathermap
+2025-03-22 10:52:38,2025-03-22,10,"Central Park, New York",52,Fair,31,,,29.79,1007.9,22,10.0
+2025-03-22,0,41,8.05,1007,54.14,51.19,10.0,Clear,clear sky,230,openweathermap
+2025-03-22 11:52:38,2025-03-22,11,"Central Park, New York",56,Fair,28,0,Calm,29.76,1006.8,23,10.0
+2025-03-22,0,39,13.8,1006,56.77,53.98,10.0,Clear,clear sky,200,openweathermap
+2025-03-22 12:52:38,2025-03-22,12,"Central Park, New York",59,Fair,23,5,Vrbl,29.72,1005.7,21,10.0
+2025-03-22,0,37,8.99,1005,59.23,56.59,10.0,Clear,clear sky,182,openweathermap
+2025-03-22 13:52:39,2025-03-22,13,"Central Park, New York",59,Fair,23,,,29.69,1004.5,21,10.0
+2025-03-22,0,34,16.11,1004,60.12,57.43,10.0,Clear,clear sky,220,openweathermap
+2025-03-22 14:52:39,2025-03-22,14,"Central Park, New York",63,Fair,22,,,29.66,1003.5,23,10.0
+2025-03-22,0,38,18.99,1004,59.5,56.95,10.0,Clear,clear sky,241,openweathermap
+2025-03-22 15:52:38,2025-03-22,15,"Central Park, New York",60,Overcast,22,8,W,29.65,1003.3,21,10.0
+2025-03-22,100,43,15.99,1004,60.12,57.85,10.0,Clouds,overcast clouds,270,openweathermap
+2025-03-22 16:52:38,2025-03-22,16,"Central Park, New York",58,A Few Clouds,31,,,29.66,1003.5,27,10.0
+2025-03-22,75,45,15.01,1004,59.92,57.72,10.0,Clouds,broken clouds,261,openweathermap
+2025-03-22 17:52:39,2025-03-22,17,"Central Park, New York",58,Partly Cloudy,35,35,G,29.66,1003.5,30,10.0
+2025-03-22,40,46,27.63,1004,59.5,57.31,10.0,Clouds,scattered clouds,270,openweathermap
+2025-03-22 18:52:39,2025-03-22,18,"Central Park, New York",59,A Few Clouds,33,,,29.67,1003.8,30,10.0
+2025-03-22,40,49,17.27,1005,56.7,54.37,10.0,Clouds,scattered clouds,260,openweathermap
+2025-03-22 18:52:41,2025-03-22,18,"Central Park, New York",59,A Few Clouds,33,,,29.67,1003.8,30,10.0
+2025-03-22,40,49,17.27,1005,56.7,54.37,10.0,Clouds,scattered clouds,260,openweathermap
+2025-03-22 19:52:39,2025-03-22,19,"Central Park, New York",59,Mostly Cloudy,32,,,29.68,1004.2,29,10.0
+2025-03-22,75,51,21.85,1006,54.75,52.32,10.0,Clouds,broken clouds,270,openweathermap
+2025-03-22 19:52:41,2025-03-22,19,"Central Park, New York",59,Mostly Cloudy,32,,,29.68,1004.2,29,10.0
+2025-03-22,75,51,21.85,1006,54.75,52.32,10.0,Clouds,broken clouds,270,openweathermap
+2025-03-22 20:52:40,2025-03-22,20,"Central Park, New York",55,Mostly Cloudy,44,36,G,29.74,1006.2,33,10.0
+2025-03-22,6,52,17,1009,52.38,49.77,10.0,Clear,clear sky,321,openweathermap
+2025-03-22 20:52:41,2025-03-22,20,"Central Park, New York",55,Mostly Cloudy,44,36,G,29.74,1006.2,33,10.0
+2025-03-22,6,52,17,1009,52.38,49.77,10.0,Clear,clear sky,321,openweathermap
+2025-03-23 06:52:49,2025-03-23,6,"Central Park, New York",32,Fair,45,25,G,30.07,1017.5,13,10.0
+2025-03-23,0,46,14,1020,29.91,19.31,10.0,Clear,clear sky,314,openweathermap
+2025-03-23 07:52:05,2025-03-23,7,"Central Park, New York",31,Fair,47,23,G,30.1,1018.4,13,10.0
+2025-03-23,0,47,17.27,1021,30.07,18.32,10.0,Clear,clear sky,320,openweathermap
+2025-03-23 08:52:05,2025-03-23,8,"Central Park, New York",31,Fair,45,16,G,30.14,1019.8,12,10.0
+2025-03-23,0,44,13.8,1021,31.33,21.2,10.0,Clear,clear sky,310,openweathermap
+2025-03-23 09:52:06,2025-03-23,9,"Central Park, New York",32,Fair,40,24,G,30.14,1019.9,10,10.0
+2025-03-23,0,35,21.85,1022,39.42,29.28,10.0,Rain,light rain,300,0.51,openweathermap
+2025-03-23 10:52:21,2025-03-23,10,"Central Park, New York",34,Fair,35,21,G,30.16,1020.4,9,10.0
+2025-03-23,0,30,17.27,1021,40.96,32.43,10.0,Clear,clear sky,300,openweathermap
+2025-03-23 11:52:21,2025-03-23,11,"Central Park, New York",35,Fair,32,,,30.18,1021.2,8,10.0
+2025-03-23,0,26,6.91,1021,43.32,39.18,10.0,Clear,clear sky,0,openweathermap
+2025-03-23 12:52:22,2025-03-23,12,"Central Park, New York",38,Fair,27,,,30.16,1020.3,7,10.0
+2025-03-23,0,22,11.5,1021,46.09,40.68,10.0,Clear,clear sky,340,openweathermap
+2025-03-23 13:52:04,2025-03-23,13,"Central Park, New York",41,Fair,27,3,Vrbl,30.17,1020.9,9,10.0
+2025-03-23,0,20,11.5,1021,47.93,42.98,10.0,Clear,clear sky,280,openweathermap
+2025-03-23 14:52:04,2025-03-23,14,"Central Park, New York",43,Fair,24,5,Vrbl,30.18,1021.0,8,10.0
+2025-03-23,0,19,12.66,1020,50.49,46.13,10.0,Clear,clear sky,310,openweathermap
+2025-03-23 15:52:05,2025-03-23,15,"Central Park, New York",45,Fair,22,6,Vrbl,30.16,1020.4,8,10.0
+2025-03-23,0,18,9.22,1020,52.3,48.07,10.0,Clear,clear sky,220,openweathermap
+2025-03-23 16:52:05,2025-03-23,16,"Central Park, New York",46,Fair,20,0,Calm,30.14,1019.7,7,10.0
+2025-03-23,0,20,8.05,1020,52.2,48.06,10.0,Clear,clear sky,310,openweathermap
+2025-03-23 17:52:06,2025-03-23,17,"Central Park, New York",48,Fair,20,3,Vrbl,30.14,1019.8,9,10.0
+2025-03-23,0,24,8.05,1020,51.6,47.59,10.0,Clear,clear sky,310,openweathermap
+2025-03-23 18:52:07,2025-03-23,18,"Central Park, New York",48,Fair,19,5,S,30.16,1020.3,8,10.0
+2025-03-23,0,35,11.01,1021,50.22,46.58,10.0,Clear,clear sky,203,openweathermap
+2025-03-23 19:52:07,2025-03-23,19,"Central Park, New York",45,Fair,35,5,Vrbl,30.16,1020.6,19,10.0
+2025-03-23,0,43,13.8,1021,48.2,42.66,10.0,Clear,clear sky,200,openweathermap
+2025-03-23 20:52:07,2025-03-23,20,"Central Park, New York",43,Fair,43,6,Vrbl,30.17,1020.7,22,10.0
+2025-03-23,0,44,11.5,1022,44.13,38.21,10.0,Clear,clear sky,200,openweathermap
+2025-03-24 06:52:15,2025-03-24,6,"Central Park, New York",39,Light Rain,82,23,G,30.04,1016.5,34,7.0
+2025-03-24,100,86,14.97,1015,41.58,33.87,10.0,Clouds,overcast clouds,160,openweathermap
+2025-03-24 07:52:34,2025-03-24,7,"Central Park, New York",39,Light Rain,82,25,G,30.01,1015.4,34,9.0
+2025-03-24,100,90,13.8,1014,41.83,34.54,10.0,Clouds,overcast clouds,140,openweathermap
+2025-03-24 08:52:34,2025-03-24,8,"Central Park, New York",40,Overcast,83,,,29.97,1014.1,35,10.0
+2025-03-24,100,91,12.66,1013,42.87,36.23,10.0,Clouds,overcast clouds,140,openweathermap
+2025-03-24 09:52:35,2025-03-24,9,"Central Park, New York",41,Light Rain,86,21,G,29.93,1012.8,37,10.0
+2025-03-24,100,95,10.36,1012,44.76,39.42,10.0,Rain,light rain,140,0.82,openweathermap
+2025-03-24 10:52:35,2025-03-24,10,"Central Park, New York",42,Light Rain Fog/Mist,85,,,29.91,1012.0,38,5.0
+2025-03-24,100,95,8.05,1010,47.43,43.61,10.0,Rain,moderate rain,130,1.5,openweathermap
+2025-03-24 11:52:36,2025-03-24,11,"Central Park, New York",43,Light Rain Fog/Mist,89,0,Calm,29.89,1011.4,40,3.0
+2025-03-24,100,96,5.75,1008,49.05,46.67,6.437,Clouds,overcast clouds,150,openweathermap
+2025-03-24 12:52:37,2025-03-24,12,"Central Park, New York",45,Light Rain,86,9,SE,29.84,1009.5,41,8.0
+2025-03-24,100,97,9.22,1007,49.24,45.37,10.0,Rain,light rain,150,0.42,openweathermap
+2025-03-24 13:52:36,2025-03-24,13,"Central Park, New York",47,Light Rain Fog/Mist,90,,,29.8,1008.3,44,4.0
+2025-03-24,100,98,6.91,1007,49.71,46.89,4.023,Rain,moderate rain,190,1.41,openweathermap
+2025-03-24 14:52:37,2025-03-24,14,"Central Park, New York",47,Light Rain Fog/Mist,93,0,Calm,29.76,1006.9,45,2.5
+2025-03-24,100,98,5.75,1007,48.69,46.24,2.816,Mist,mist,20,1,openweathermap
+2025-03-24 15:52:37,2025-03-24,15,"Central Park, New York",46,Light Rain Fog/Mist,93,0,Calm,29.74,1006.2,44,2.5
+2025-03-24,100,90,8.05,1007,51.13,50.18,3.219,Rain,moderate rain,300,2.19,openweathermap
+2025-03-27 12:52:09,2025-03-27,12,"Central Park, New York",43,Fair,26,17,G,30.25,1023.7,10,10.0
+2025-03-27,0,27,21.85,1023,45.79,37.71,10.0,Clear,clear sky,280,openweathermap
+2025-03-27 13:52:37,2025-03-27,13,"Central Park, New York",46,Fair,22,7,Vrbl,30.23,1023.0,9,10.0
+2025-03-27,0,24,11.01,1023,48.42,43.74,10.0,Clear,clear sky,301,openweathermap
+2025-03-27 14:52:41,2025-03-27,14,"Central Park, New York",48,Fair,19,,,30.22,1022.6,8,10.0
+2025-03-27,0,23,18.41,1022,50.18,45.99,10.0,Clear,clear sky,270,openweathermap
+2025-03-27 15:52:42,2025-03-27,15,"Central Park, New York",50,Fair,17,18,G,30.2,1021.9,7,10.0
+2025-03-27,0,22,8.01,1022,51.12,46.96,10.0,Clear,clear sky,244,openweathermap
+2025-03-27 16:52:42,2025-03-27,16,"Central Park, New York",51,Fair,17,23,G,30.19,1021.5,7,10.0
+2025-03-27,0,20,16.11,1022,52.29,48.15,10.0,Clear,clear sky,270,openweathermap
+2025-03-27 17:52:43,2025-03-27,17,"Central Park, New York",52,Fair,16,17,G,30.19,1021.5,7,10.0
+2025-03-27,0,19,17.27,1022,52.84,48.72,10.0,Clear,clear sky,290,openweathermap
+2025-03-27 18:52:43,2025-03-27,18,"Central Park, New York",51,Fair,13,22,G,30.2,1021.7,2,10.0
+2025-03-27,0,20,16.11,1023,52.48,48.38,10.0,Clear,clear sky,300,openweathermap
+2025-03-27 19:52:44,2025-03-27,19,"Central Park, New York",51,Fair,14,7,Vrbl,30.2,1021.9,3,10.0
+2025-03-27,0,27,8.99,1023,50.2,46.18,10.0,Clear,clear sky,243,openweathermap
+2025-03-27 20:52:44,2025-03-27,20,"Central Park, New York",49,Fair,21,5,W,30.21,1022.3,10,10.0
+2025-03-27,0,31,11.5,1024,48.87,44.15,10.0,Clear,clear sky,270,openweathermap
